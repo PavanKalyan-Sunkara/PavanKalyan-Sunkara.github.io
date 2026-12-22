@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pavan Kalyan Sunkara — Senior Mendix Developer & Low-Code Architect</title>
-<meta name="description" content="Mendix Certified Advanced Developer. I assemble enterprise-grade web & mobile apps — fast, secure, affordable. Available for freelance & contract builds.">
+<title>Pavan Kalyan Sunkara | Mendix Consultant</title>
+<meta name="description" content="Mendix Consultant at alfanar in Riyadh. Mendix Certified Advanced Developer building enterprise web and mobile apps, integrations and AI features.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pavankalyan-sunkara.github.io/">
-<meta property="og:title" content="Pavan Kalyan Sunkara — Senior Mendix Developer & Low-Code Architect">
-<meta property="og:description" content="I assemble enterprise-grade apps — fast, secure, affordable. Mendix Certified Advanced. Freelance & contract builds welcome.">
+<meta property="og:title" content="Pavan Kalyan Sunkara | Mendix Consultant">
+<meta property="og:description" content="Mendix Consultant at alfanar in Riyadh. Mendix Certified Advanced Developer building enterprise web and mobile apps, integrations and AI features.">
 <meta property="og:image" content="https://pavankalyan-sunkara.github.io/og-image.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="627">
 <meta name="twitter:card" content="summary_large_image">
@@ -20,17 +20,16 @@
 :root{
   --bg:#05070d; --bg-2:#090d16; --panel:#0d1220;
   --line:rgba(130,180,220,0.12); --line-strong:rgba(130,180,220,0.30);
-  --ink:#eaf1f7; --ink-dim:#8b9bb2; --ink-faint:#586580;
+  --ink:#eaf1f7; --ink-dim:#a3b1c6; --ink-faint:#7f8da6;
   --teal:#2dd4bf; --violet:#a78bfa; --sky:#38bdf8; --amber:#fbbf24; --pink:#f472b6;
   --accent:#2dd4bf; --accent-2:#a78bfa;
   --mono:"JetBrains Mono",monospace; --sans:"Sora",sans-serif; --serif:"Instrument Serif",serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased;cursor:none}
-@media(hover:none),(max-width:860px){body{cursor:auto}}
-a,button{cursor:none}
-@media(hover:none),(max-width:860px){a,button{cursor:pointer}}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+button{cursor:pointer}
+a:focus-visible,button:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
 
 /* aurora background */
 .aurora{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
@@ -44,22 +43,8 @@ a,button{cursor:none}
   mask-image:radial-gradient(ellipse 100% 60% at 50% 0%,#000 20%,transparent 72%);
   -webkit-mask-image:radial-gradient(ellipse 100% 60% at 50% 0%,#000 20%,transparent 72%);}
 
-/* custom cursor */
-.cursor,.cursor-dot{position:fixed;top:0;left:0;z-index:999;pointer-events:none;border-radius:50%;mix-blend-mode:screen}
-.cursor{width:34px;height:34px;border:1.5px solid var(--teal);transform:translate(-50%,-50%);transition:width .2s,height .2s,background .2s,border-color .2s}
-.cursor.big{width:64px;height:64px;background:rgba(45,212,191,.12);border-color:transparent}
-.cursor-dot{width:5px;height:5px;background:var(--teal);transform:translate(-50%,-50%)}
-@media(hover:none),(max-width:860px){.cursor,.cursor-dot{display:none}}
-
 .wrap{max-width:1200px;margin:0 auto;padding:0 30px;position:relative;z-index:2}
 #progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--teal),var(--violet));z-index:60;box-shadow:0 0 14px var(--teal)}
-
-#loader{position:fixed;inset:0;z-index:200;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;transition:opacity .8s,visibility .8s}
-#loader.done{opacity:0;visibility:hidden}
-#loader .lmark{font-family:var(--sans);font-weight:800;font-size:26px;letter-spacing:-.5px;background:linear-gradient(120deg,var(--teal),var(--violet));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-#loader .lbar{width:180px;height:2px;background:var(--line);border-radius:2px;overflow:hidden}
-#loader .lbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--violet));transition:width .3s}
-#loader .lpct{font-family:var(--mono);font-size:11px;color:var(--ink-faint);letter-spacing:2px}
 
 /* NAV */
 nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:18px 30px;backdrop-filter:blur(14px);background:linear-gradient(180deg,rgba(5,7,13,.86),rgba(5,7,13,0));transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
@@ -85,13 +70,13 @@ nav.scrolled{background:rgba(5,7,13,.93);border-bottom:1px solid var(--line)}
 .menu-btn{display:none;background:none;border:1px solid var(--line-strong);border-radius:8px;color:var(--ink);font-family:var(--mono);font-size:12px;padding:8px 12px}
 
 /* HERO */
-.hero{min-height:100vh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding:110px 0 50px;position:relative}
+.hero{min-height:100vh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding:110px 30px 50px;position:relative}
 .hero-eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:2px;color:var(--teal);text-transform:uppercase;margin-bottom:24px;display:flex;align-items:center;gap:12px;opacity:0}
 .hero-eyebrow .pill{border:1px solid var(--line-strong);border-radius:20px;padding:5px 12px;display:flex;align-items:center;gap:8px}
 .hero-eyebrow .pill i{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 10px var(--teal);animation:blink 1.6s infinite}
 @keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
 h1.hero-name{font-weight:800;font-size:clamp(44px,6.6vw,86px);line-height:.98;letter-spacing:-3px;margin-bottom:4px}
-h1.hero-name .ln{display:block;overflow:hidden}
+h1.hero-name .ln{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}
 h1.hero-name .ln span{display:block;transform:translateY(110%)}
 .hero-name .grad{background:linear-gradient(120deg,var(--teal),var(--violet) 60%,var(--sky));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .hero-role{font-family:var(--serif);font-style:italic;font-size:clamp(21px,2.7vw,31px);color:var(--ink-dim);margin-top:18px;margin-bottom:24px;opacity:0}
@@ -166,6 +151,7 @@ section{padding:110px 0;position:relative;z-index:2}
 .exp-meta .exp-date{font-family:var(--mono);font-size:12.5px;color:var(--teal)}
 .exp-meta .exp-loc{font-family:var(--mono);font-size:12px;color:var(--ink-faint);margin-top:5px}
 .exp-meta .exp-kind{font-family:var(--mono);font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink-faint);margin-top:10px;border:1px solid var(--line);border-radius:5px;padding:3px 8px;display:inline-block}
+.exp-meta .exp-kind.now{color:var(--teal);border-color:rgba(45,212,191,.45)}
 .exp-co{font-weight:700;font-size:23px;letter-spacing:-.6px;transition:color .25s}
 .exp-title{font-family:var(--mono);font-size:13px;color:var(--violet);margin-top:3px;margin-bottom:16px}
 .exp-points{list-style:none;display:flex;flex-direction:column;gap:10px}
@@ -227,11 +213,11 @@ section{padding:110px 0;position:relative;z-index:2}
 .logo-chip.dom svg{width:12px;height:12px;opacity:.7}
 
 /* CERTS */
-.cert-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.cert{border:1px solid var(--line);border-radius:16px;padding:26px;background:rgba(13,18,32,.5);text-align:center;transition:all .3s;position:relative;overflow:hidden}
+.cert-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.cert{border:1px solid var(--line);border-radius:16px;padding:26px 16px;background:rgba(13,18,32,.5);text-align:center;transition:all .3s;position:relative;overflow:hidden}
 .cert:hover{border-color:var(--teal);transform:translateY(-5px)}
 .cert .mx{width:50px;height:50px;border-radius:13px;background:linear-gradient(135deg,#1ba39c,#0d7d77);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-weight:800;font-size:20px;color:#fff;letter-spacing:-1px}
-.cert h5{font-weight:600;font-size:15px;letter-spacing:-.3px;margin-bottom:6px}
+.cert h5{min-height:2.6em;line-height:1.3;font-weight:600;font-size:15px;letter-spacing:-.3px;margin-bottom:6px}
 .cert .cmeta{font-family:var(--mono);font-size:11px;color:var(--ink-faint)}
 .cert .cbadge{font-family:var(--mono);font-size:9.5px;letter-spacing:1px;text-transform:uppercase;color:var(--teal);border:1px solid var(--line);border-radius:5px;padding:3px 8px;display:inline-block;margin-top:13px}
 .cert.pursuing{border-style:dashed}.cert.pursuing .mx{background:linear-gradient(135deg,#3a4a52,#26323a)}
@@ -260,7 +246,7 @@ section{padding:110px 0;position:relative;z-index:2}
 footer{border-top:1px solid var(--line);padding:34px 0;text-align:center;position:relative;z-index:2}
 footer p{font-family:var(--mono);font-size:12px;color:var(--ink-faint)}
 
-@media(max-width:960px){.hero{grid-template-columns:1fr}.hero-flow{display:none}.metrics{grid-template-columns:repeat(3,1fr)}.pipe-layout{grid-template-columns:1fr;gap:8px}.pipe-stage{position:relative;height:auto;top:auto;padding:20px 0 4px}}
+@media(max-width:960px){.hero.wrap{grid-template-columns:1fr;min-height:0;padding:112px 20px 30px}.hero-flow{height:auto}#bg3d,.flow-label,.flow-caption{display:none}.flow-inset{position:static;width:100%;max-width:420px}.cert-grid{grid-template-columns:repeat(3,1fr)}.metrics{grid-template-columns:repeat(3,1fr)}.pipe-layout{grid-template-columns:1fr;gap:8px}.pipe-stage{position:relative;height:auto;top:auto;padding:20px 0 4px}}
 @media(max-width:860px){
   .nav-links{position:fixed;top:64px;right:16px;flex-direction:column;background:var(--panel);border:1px solid var(--line-strong);border-radius:14px;padding:20px 24px;gap:18px;align-items:flex-start;display:none;box-shadow:0 20px 50px rgba(0,0,0,.5);max-width:80vw}
   .nav-links.open{display:flex}.nav-icons{gap:10px}.menu-btn{display:block}
@@ -278,7 +264,7 @@ footer p{font-family:var(--mono);font-size:12px;color:var(--ink-faint)}
 }
 @media(max-width:520px){
   .metrics{grid-template-columns:repeat(2,1fr)}
-  .cert-grid{grid-template-columns:1fr}
+  .cert-grid{grid-template-columns:repeat(2,1fr);gap:12px}.cert:last-child,.metric:last-child{grid-column:1/-1}.cert:last-child h5{min-height:0}.cert{padding:22px 12px}
   .hero-cta-row{flex-direction:column;align-items:stretch}
   .hero-cta-row .btn{justify-content:center}
   .contact-row{flex-direction:column;align-items:stretch}
@@ -287,50 +273,49 @@ footer p{font-family:var(--mono);font-size:12px;color:var(--ink-faint)}
   .pipe-card h3{font-size:21px}
   .contact-links{gap:16px;flex-direction:column;align-items:center}
 }
+@media(max-width:360px){.contact-links a{font-size:11.5px}.pipe-card h3{font-size:19px}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.001s!important;transition-duration:.001s!important}h1.hero-name .ln span{transform:none}.reveal{opacity:1;transform:none}.aurora::before,.aurora::after{animation:none}}
 </style>
+<noscript><style>.reveal,.anim,.pipe-card{opacity:1!important;transform:none!important}h1.hero-name .ln span{transform:none!important}</style></noscript>
 </head>
 <body>
-<div id="loader"><div class="lmark">Pavan<span style="color:var(--teal);-webkit-text-fill-color:var(--teal)">.</span>Sunkara</div><div class="lbar"><i id="lbarFill"></i></div><div class="lpct" id="lpct">ASSEMBLING 0%</div></div>
 <div class="aurora"></div>
 <div class="grid-overlay"></div>
-<div class="cursor" id="cursor"></div><div class="cursor-dot" id="cursorDot"></div>
 <div id="progress"></div>
 
 <nav id="nav">
   <button class="brand" id="brandTop" aria-label="Back to top"><span class="blk"><i></i><i></i><i></i></span>Pavan<span style="color:var(--teal)">.mx</span></button>
-  <button class="menu-btn" id="menuBtn">MENU</button>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">MENU</button>
   <div class="nav-links" id="navLinks">
-    <a href="#services" data-cursor>Services</a>
-    <a href="#experience" data-cursor>Experience</a>
-    <a href="#pipeline" data-cursor>Projects</a>
-    <a href="#skills" data-cursor>Skills</a>
-    <a href="#sysdesign" data-cursor>Architecture</a>
-    <a href="#certs" data-cursor>Certs</a>
-    <a href="Pavan_Kalyan_Sunkara_Resume.pdf" download data-cursor>Résumé ↓</a>
+    <a href="#experience">Experience</a>
+    <a href="#pipeline">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#certs">Certs</a>
+    <a href="Pavan_Kalyan_Sunkara_Resume.pdf" download>Résumé ↓</a>
     <span class="nav-icons">
-      <a href="https://linkedin.com/in/pavankalyansunkara" target="_blank" rel="noopener" class="nav-ic" data-cursor aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
-      <a href="mailto:sunkara.pavankalyan02@gmail.com" class="nav-ic" data-cursor aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 5a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5zm2 1.4V18h16V6.4l-8 5.5-8-5.5zM4.8 6 12 11l7.2-5H4.8z"/></svg></a>
+      <a href="https://linkedin.com/in/pavankalyansunkara" target="_blank" rel="noopener" class="nav-ic" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+      <a href="mailto:sunkara.pavankalyan02@gmail.com" class="nav-ic" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 5a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5zm2 1.4V18h16V6.4l-8 5.5-8-5.5zM4.8 6 12 11l7.2-5H4.8z"/></svg></a>
     </span>
-    <a href="#contact" class="nav-cta" data-cursor>Hire me</a>
+    <a href="#contact" class="nav-cta">Contact</a>
   </div>
 </nav>
 
 <!-- HERO -->
 <header class="hero wrap">
   <div class="hero-copy">
-    <div class="hero-eyebrow anim"><span class="pill"><i></i>Available for freelance &amp; contract</span></div>
+    <div class="hero-eyebrow anim"><span class="pill"><i></i>Mendix Consultant at alfanar, Riyadh</span></div>
     <h1 class="hero-name">
       <span class="ln"><span class="anim-name">Pavan Kalyan</span></span>
       <span class="ln"><span class="anim-name grad">Sunkara</span></span>
     </h1>
-    <p class="hero-role anim">I <b>assemble</b> enterprise apps — the low-code way.</p>
-    <p class="hero-desc anim">Mendix Certified <b>Advanced Developer</b> with 4+ years shipping secure, scalable Web &amp; Native Mobile apps. <b>8+ production applications</b> across HR, warehouse, operations &amp; data-migration — built fast, without the enterprise price tag.</p>
+    <p class="hero-role anim">I <b>assemble</b> enterprise apps, the low-code way.</p>
+    <p class="hero-desc anim">Mendix Certified <b>Advanced Developer</b> with 4+ years of hands-on Mendix experience and 5+ years overall in IT. I build secure web and mobile apps, integrations and <b>AI features</b>, and I enjoy <b>teaching Mendix</b> to other developers.</p>
     <div class="hero-cta-row anim">
-      <a href="#contact" class="btn btn-primary" data-cursor>Start a project →</a>
-      <a href="Pavan_Kalyan_Sunkara_Resume.pdf" download class="btn btn-violet" data-cursor>Résumé ↓</a>
-      <a href="#pipeline" class="btn btn-ghost" data-cursor>See my work</a>
+      <a href="#pipeline" class="btn btn-primary">See my work →</a>
+      <a href="Pavan_Kalyan_Sunkara_Resume.pdf" download class="btn btn-violet">Résumé ↓</a>
+      <a href="#contact" class="btn btn-ghost">Contact me</a>
     </div>
   </div>
   <div class="hero-flow anim" id="heroFlow">
@@ -347,15 +332,15 @@ footer p{font-family:var(--mono);font-size:12px;color:var(--ink-faint)}
 <div class="wrap">
   <div class="marquee anim" id="marquee">
     <div class="marquee-track">
-      <span>Mendix</span><span>Web &amp; Native Mobile</span><span>Microflows</span><span>AI Bot Builder</span><span>RAG</span><span>SSO / SAML</span><span>REST · SOAP · OData</span><span>Graph API</span><span>Teamcenter</span><span>Azure · CI/CD</span><span>OQL · XPath</span>
-      <span>Mendix</span><span>Web &amp; Native Mobile</span><span>Microflows</span><span>AI Bot Builder</span><span>RAG</span><span>SSO / SAML</span><span>REST · SOAP · OData</span><span>Graph API</span><span>Teamcenter</span><span>Azure · CI/CD</span><span>OQL · XPath</span>
+      <span>Mendix</span><span>Web &amp; Native Mobile</span><span>Microflows</span><span>AI Bot Builder</span><span>RAG</span><span>SSO / SAML</span><span>REST · SOAP · OData</span><span>Graph API</span><span>Teamcenter</span><span>Azure · CI/CD</span><span>OQL · XPath</span><span>.NET</span>
+      <span>Mendix</span><span>Web &amp; Native Mobile</span><span>Microflows</span><span>AI Bot Builder</span><span>RAG</span><span>SSO / SAML</span><span>REST · SOAP · OData</span><span>Graph API</span><span>Teamcenter</span><span>Azure · CI/CD</span><span>OQL · XPath</span><span>.NET</span>
     </div>
   </div>
   <div class="metrics anim" id="metrics">
     <div class="metric"><div class="value" data-target="4" data-suffix="+"></div><div class="label">Years</div><div class="sub">low-code focus</div></div>
-    <div class="metric"><div class="value" data-target="8" data-suffix="+"></div><div class="label">Apps shipped</div><div class="sub">production-grade</div></div>
+    <div class="metric"><div class="value" data-target="7" data-suffix="+"></div><div class="label">Apps delivered</div><div class="sub">web &amp; native mobile</div></div>
     <div class="metric"><div class="value" data-target="50" data-suffix="K+"></div><div class="label">Records migrated</div><div class="sub">zero data loss</div></div>
-    <div class="metric"><div class="value" data-target="3" data-suffix="+"></div><div class="label">Mendix certs</div><div class="sub">incl. Advanced</div></div>
+    <div class="metric"><div class="value" data-target="3" data-suffix=""></div><div class="label">Developer certs</div><div class="sub">incl. Advanced</div></div>
     <div class="metric"><div class="value" data-target="50" data-suffix="%"></div><div class="label">Faster onboarding</div><div class="sub">via automation</div></div>
   </div>
 </div>
@@ -365,16 +350,16 @@ footer p{font-family:var(--mono);font-size:12px;color:var(--ink-faint)}
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="sec-tag"><span class="bar"></span><span class="num">01</span> What I do</div>
-      <h2 class="sec-title" data-scramble>Apps built <span class="ital">fast, secure &amp; affordable.</span></h2>
-      <p class="sec-sub">From a startup MVP to enterprise modernization — I deliver the whole build, end to end.</p>
+      <h2 class="sec-title">Apps built <span class="ital">secure &amp; to scale.</span></h2>
+      <p class="sec-sub">Enterprise applications from requirements to release, in Mendix and now in .NET.</p>
     </div>
     <div class="svc-grid">
-      <div class="svc reveal" data-tilt data-cursor><span class="svc-no">01</span><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H4z"/><path d="M2 20h20M9 8l-2 2 2 2M15 8l2 2-2 2"/></svg></div><h3>Custom Web &amp; Mobile Apps</h3><p>End-to-end <b>Mendix Web &amp; Native Mobile</b> apps — from domain modeling to launch. Responsive, fast, built to scale.</p></div>
-      <div class="svc reveal" data-tilt data-cursor><span class="svc-no">02</span><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Enterprise Security &amp; SSO</h3><p>RBAC, <b>SSO (SAML 2.0 / OAuth 2.0)</b>, data-access rules &amp; input validation baked in — secure from day one.</p></div>
-      <div class="svc reveal" data-tilt data-cursor><span class="svc-no">03</span><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M4 7c0-1.5 3.5-3 8-3s8 1.5 8 3-3.5 3-8 3-8-1.5-8-3z"/><path d="M4 7v10c0 1.5 3.5 3 8 3s8-1.5 8-3V7M4 12c0 1.5 3.5 3 8 3s8-1.5 8-3"/></svg></div><h3>Integrations &amp; Migration</h3><p><b>REST / SOAP / OData / Graph API</b>, Teamcenter connectors &amp; clean ETL — 50K+ records moved with zero loss.</p></div>
-      <div class="svc reveal" data-tilt data-cursor><span class="svc-no">04</span><div class="svc-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/></svg></div><h3>AI Bots &amp; Automation</h3><p>Custom <b>Mendix AI Bots with RAG</b> knowledge injection, workflow automation &amp; smart self-service.</p></div>
-      <div class="svc reveal" data-tilt data-cursor><span class="svc-no">05</span><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 7 3M12 2v6M22 5l-4 4"/></svg></div><h3>Performance &amp; CI/CD</h3><p>OQL/XPath tuning, lazy loading, async task queues &amp; <b>CI/CD on Mendix Cloud &amp; Azure</b> — fast, reliable releases.</p></div>
-      <div class="svc reveal" data-tilt data-cursor><span class="svc-no">06</span><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Mentoring &amp; Enablement</h3><p>I mentor Mendix developers — best practices, cert prep — and help teams &amp; job-seekers grow their low-code skills.</p></div>
+      <div class="svc reveal" data-tilt><span class="svc-no">01</span><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H4z"/><path d="M2 20h20M9 8l-2 2 2 2M15 8l2 2-2 2"/></svg></div><h3>Custom Web &amp; Mobile Apps</h3><p>End-to-end <b>Mendix Web &amp; Native Mobile</b> apps, from domain modeling to launch.</p></div>
+      <div class="svc reveal" data-tilt><span class="svc-no">02</span><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Enterprise Security &amp; SSO</h3><p>RBAC, <b>SSO (SAML 2.0 / OAuth 2.0)</b>, data-access rules and input validation, planned from the start.</p></div>
+      <div class="svc reveal" data-tilt><span class="svc-no">03</span><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M4 7c0-1.5 3.5-3 8-3s8 1.5 8 3-3.5 3-8 3-8-1.5-8-3z"/><path d="M4 7v10c0 1.5 3.5 3 8 3s8-1.5 8-3V7M4 12c0 1.5 3.5 3 8 3s8-1.5 8-3"/></svg></div><h3>Integrations &amp; Migration</h3><p><b>REST / SOAP / OData / Graph API</b>, Teamcenter connectors and ETL, with 50K+ records moved and none lost.</p></div>
+      <div class="svc reveal" data-tilt><span class="svc-no">04</span><div class="svc-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/></svg></div><h3>AI Bots &amp; Automation</h3><p>Custom <b>Mendix AI Bots with RAG</b> knowledge injection, plus AI-assisted development with the Mendix SDK and Claude Code.</p></div>
+      <div class="svc reveal" data-tilt><span class="svc-no">05</span><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 7 3M12 2v6M22 5l-4 4"/></svg></div><h3>Performance &amp; CI/CD</h3><p>OQL/XPath tuning, lazy loading, async task queues &amp; <b>CI/CD on Mendix Cloud &amp; Azure</b>.</p></div>
+      <div class="svc reveal" data-tilt><span class="svc-no">06</span><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg></div><h3>.NET Web Applications</h3><p>Now working on a new <b>.NET web app</b> at alfanar while building up my C# and Azure DevOps skills.</p></div>
     </div>
   </div>
 </section>
@@ -384,20 +369,33 @@ footer p{font-family:var(--mono);font-size:12px;color:var(--ink-faint)}
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="sec-tag"><span class="bar"></span><span class="num">02</span> Experience</div>
-      <h2 class="sec-title" data-scramble>Where I've <span class="ital">delivered.</span></h2>
-      <p class="sec-sub">Four years, deep specialization — enterprise low-code at leading global firms, with direct international client engagement.</p>
+      <h2 class="sec-title">Where I've <span class="ital">delivered.</span></h2>
+      <p class="sec-sub">Enterprise low-code across alfanar, Nagarro and Hexaware, working directly with international clients.</p>
     </div>
     <div>
       <div class="exp reveal">
-        <div class="exp-meta"><div class="exp-date">NOV 2024 — PRESENT</div><div class="exp-loc">Hyderabad, India</div><span class="exp-kind">Full-time</span></div>
+        <div class="exp-meta"><div class="exp-date">NOV 2026 — PRESENT</div><div class="exp-loc">Riyadh, Saudi Arabia</div><span class="exp-kind now">Current</span></div>
+        <div>
+          <div class="exp-co">alfanar</div>
+          <div class="exp-title">Mendix Consultant</div>
+          <ul class="exp-points">
+            <li>Working on <b>HR Digital Hub</b>, a new .NET web application for HR requests: analysing business requirements and mapping the request, approval and reporting flow.</li>
+            <li>Developing the <b>Food Safety</b> application in Mendix, with separate development, QA and production environments.</li>
+            <li>Built a <b>proof of concept</b> that uses the Mendix SDK (TypeScript) and Claude Code to generate app modules on a development branch.</li>
+            <li>Teach <b>junior team members</b> Mendix concepts and best practices.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="exp reveal">
+        <div class="exp-meta"><div class="exp-date">NOV 2024 — SEP 2026</div><div class="exp-loc">Hyderabad, India</div><span class="exp-kind">Full-time</span></div>
         <div>
           <div class="exp-co">Nagarro Software</div>
           <div class="exp-title">Senior Mendix Developer</div>
           <ul class="exp-points">
-            <li>Architected <b>4+ enterprise Mendix Web &amp; Native Mobile apps</b> with SSO (SAML 2.0 / OAuth 2.0), ACP/role-based security &amp; domain modeling — <b>zero critical incidents</b> post-launch.</li>
+            <li>Architected <b>4+ enterprise Mendix Web &amp; Native Mobile apps</b> with SSO (SAML 2.0 / OAuth 2.0), ACP/role-based security &amp; domain modeling, with <b>zero critical incidents</b> post-launch.</li>
             <li>Built a <b>Mendix AI Bot</b> with custom knowledge-base injection (RAG); engineered REST/SOAP/OData/Graph API integrations, cutting <b>ETL reconciliation effort by 40%</b>.</li>
             <li>Managed <b>CI/CD pipelines</b> on Mendix Cloud &amp; Azure with Git branching; reduced release cycles by <b>30%</b> and liaised directly with international clients.</li>
-            <li>Applied <b>system design principles</b> — API gateway patterns, webhook-driven event integration &amp; Redis caching concepts — to inform scalable, high-performance architecture.</li>
+            <li>Applied <b>system design principles</b> (API gateway patterns, webhook-driven integration, caching concepts) to inform scalable architecture decisions.</li>
             <li>Mentored <b>4 junior developers</b>; Excellence Award recipient.</li>
           </ul>
         </div>
@@ -408,10 +406,17 @@ footer p{font-family:var(--mono);font-size:12px;color:var(--ink-faint)}
           <div class="exp-co">Hexaware Technologies</div>
           <div class="exp-title">Mendix Developer</div>
           <ul class="exp-points">
-            <li>Delivered <b>3+ Mendix Web &amp; Native Mobile apps</b> with REST, SOAP, Microsoft Graph API, Teamcenter &amp; SSO/SAML — reduced manual data entry by <b>35%</b>.</li>
-            <li>Optimized performance via OQL/XPath tuning, microflow splitting, lazy loading &amp; async task queues — cut client onboarding time by <b>50%</b>. Excellence Award.</li>
-            <li>Owned the full SDLC — requirements, design, build, testing &amp; deployment — collaborating directly with clients.</li>
+            <li>Delivered <b>3+ Mendix Web &amp; Native Mobile apps</b> with REST, SOAP, Microsoft Graph API, Teamcenter &amp; SSO/SAML; reduced manual data entry by <b>35%</b>.</li>
+            <li>Optimized performance via OQL/XPath tuning, microflow splitting, lazy loading &amp; async task queues; cut client onboarding time by <b>50%</b>. Excellence Award.</li>
+            <li>Owned the full SDLC, from requirements and design to testing and deployment, working directly with clients.</li>
           </ul>
+        </div>
+      </div>
+      <div class="exp reveal">
+        <div class="exp-meta"><div class="exp-date">MAY 2021 — APR 2022</div><span class="exp-kind">Internship</span></div>
+        <div>
+          <div class="exp-co">Hexaware Technologies</div>
+          <div class="exp-title">Mendix Intern</div>
         </div>
       </div>
     </div>
@@ -422,17 +427,33 @@ footer p{font-family:var(--mono);font-size:12px;color:var(--ink-faint)}
 <div id="pipeline">
   <div class="wrap sec-head reveal pipe-head">
     <div class="sec-tag"><span class="bar"></span><span class="num">03</span> Projects</div>
-    <h2 class="sec-title" data-scramble>Watch them <span class="ital">assemble.</span></h2>
-    <p class="sec-sub">Real production builds. Scroll — each one assembles on the left as you go.</p>
+    <h2 class="sec-title">Watch them <span class="ital">assemble.</span></h2>
+    <p class="sec-sub">What I am building now and what I have delivered. Each one assembles as you scroll.</p>
   </div>
   <div class="wrap">
     <div class="pipe-layout">
       <div class="pipe-stage">
         <div class="pipe-screen" id="pipeScreen"></div>
-        <div class="pipe-cap"><span class="tag" id="pipeTag">PROJECT 01 / 04</span><span class="ttl" id="pipeTtl">An AI bot that answers for itself</span></div>
+        <div class="pipe-cap"><span class="tag" id="pipeTag">PROJECT 01 / 06</span><span class="ttl" id="pipeTtl">HR requests in one place</span></div>
       </div>
       <div class="pipe-track">
         <div class="pipe-panel" data-scene="0"><div class="pipe-card">
+          <div class="p-tag"><span class="bar"></span>alfanar · In progress</div>
+          <h3>HR <span class="em">Digital Hub</span></h3>
+          <div class="p-sub">.NET · C# · Azure DevOps</div>
+          <p>A new <b>.NET web application</b> for HR requests, covering request creation, approval and reporting.</p>
+          <ul><li>Business requirements analysed and process flow mapped.</li><li><b>Role-based access</b> for each step of a request.</li><li>Delivery planned through Azure DevOps.</li></ul>
+          <div class="tech-row"><span class="chip">.NET</span><span class="chip">C#</span><span class="chip">Azure DevOps</span></div>
+        </div></div>
+        <div class="pipe-panel" data-scene="1"><div class="pipe-card">
+          <div class="p-tag"><span class="bar"></span>alfanar · In progress</div>
+          <h3>Food Safety <span class="em">Application</span></h3>
+          <div class="p-sub">Mendix · Microflows</div>
+          <p>A <b>Mendix application</b> for food safety, now in development.</p>
+          <ul><li>Separate <b>development, QA and production</b> environments.</li></ul>
+          <div class="tech-row"><span class="chip">Mendix</span><span class="chip">Microflows</span></div>
+        </div></div>
+        <div class="pipe-panel" data-scene="2"><div class="pipe-card">
           <div class="p-tag"><span class="bar"></span>AI · RAG</div>
           <h3>Mendix <span class="em">AI Bot</span></h3>
           <div class="p-sub">Mendix · AI Bot Builder · RAG · Microflows</div>
@@ -440,7 +461,7 @@ footer p{font-family:var(--mono);font-size:12px;color:var(--ink-faint)}
           <ul><li>Custom knowledge base via <b>RAG</b> for accurate, domain-aware answers.</li><li>Reduced support tickets significantly.</li><li>Built on AI Bot Builder with Microflow orchestration.</li></ul>
           <div class="tech-row"><span class="chip">Mendix</span><span class="chip">AI Bot Builder</span><span class="chip">RAG</span><span class="chip">Microflows</span></div>
         </div></div>
-        <div class="pipe-panel" data-scene="1"><div class="pipe-card">
+        <div class="pipe-panel" data-scene="3"><div class="pipe-card">
           <div class="p-tag"><span class="bar"></span>Workflow · Security</div>
           <h3>HR &amp; <span class="em">Operations Platform</span></h3>
           <div class="p-sub">Mendix · Graph API · SSO · SAML · Java Actions</div>
@@ -448,7 +469,7 @@ footer p{font-family:var(--mono);font-size:12px;color:var(--ink-faint)}
           <ul><li>Cut onboarding time by <b>50%</b>.</li><li>Secure RBAC &amp; SSO (SAML) across the platform.</li><li>Graph API + automated notifications.</li></ul>
           <div class="tech-row"><span class="chip">Mendix</span><span class="chip">Graph API</span><span class="chip">SSO / SAML</span><span class="chip">Java Actions</span></div>
         </div></div>
-        <div class="pipe-panel" data-scene="2"><div class="pipe-card">
+        <div class="pipe-panel" data-scene="4"><div class="pipe-card">
           <div class="p-tag"><span class="bar"></span>Migration · Data</div>
           <h3>Enterprise <span class="em">App Migration</span></h3>
           <div class="p-sub">Mendix · OQL · REST · OData · ETL · Azure</div>
@@ -456,7 +477,7 @@ footer p{font-family:var(--mono);font-size:12px;color:var(--ink-faint)}
           <ul><li><b>Zero data loss</b> across 50,000+ records.</li><li>Cleaner, faster data layer via re-modeling.</li><li>CI/CD on Azure with staged releases.</li></ul>
           <div class="tech-row"><span class="chip">Mendix</span><span class="chip">OQL</span><span class="chip">OData</span><span class="chip">ETL</span><span class="chip">Azure</span></div>
         </div></div>
-        <div class="pipe-panel" data-scene="3"><div class="pipe-card">
+        <div class="pipe-panel" data-scene="5"><div class="pipe-card">
           <div class="p-tag"><span class="bar"></span>Operations · Performance</div>
           <h3>Warehouse <span class="em">Management App</span></h3>
           <div class="p-sub">Mendix · REST · Task Queues · Excel</div>
@@ -474,8 +495,8 @@ footer p{font-family:var(--mono);font-size:12px;color:var(--ink-faint)}
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="sec-tag"><span class="bar"></span><span class="num">04</span> Capabilities</div>
-      <h2 class="sec-title" data-scramble>The full <span class="ital">toolkit.</span></h2>
-      <p class="sec-sub">Hover any tool to bring it to life.</p>
+      <h2 class="sec-title">The full <span class="ital">toolkit.</span></h2>
+      <p class="sec-sub">The platforms and tools I work with.</p>
     </div>
     <div class="skills-grid" id="skillsGrid"></div>
   </div>
@@ -486,16 +507,32 @@ footer p{font-family:var(--mono);font-size:12px;color:var(--ink-faint)}
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="sec-tag"><span class="bar"></span><span class="num">05</span> System Design</div>
-      <h2 class="sec-title" data-scramble>Beyond low-code — <span class="ital">architecture depth.</span></h2>
-      <p class="sec-sub">Self-directed study I apply to inform scalable Mendix architecture &amp; high-performance integration design.</p>
+      <h2 class="sec-title">Beyond low-code: <span class="ital">architecture.</span></h2>
+      <p class="sec-sub">Self-directed study that I use to inform Mendix architecture and integration design.</p>
     </div>
     <div class="sysd-grid">
-      <div class="sysd reveal" data-tilt data-cursor><div class="sysd-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div><h3>Microservices &amp; API Gateways</h3><p>Service decomposition, gateway routing &amp; aggregation patterns for clean, scalable integration boundaries.</p></div>
-      <div class="sysd reveal" data-tilt data-cursor><div class="sysd-ic"><svg viewBox="0 0 24 24"><path d="M4 12h6l2-5 3 10 2-5h3"/></svg></div><h3>Event-Driven &amp; Webhooks</h3><p>Webhook-driven event integration and async messaging for responsive, decoupled systems.</p></div>
-      <div class="sysd reveal" data-tilt data-cursor><div class="sysd-ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="6" rx="2"/><rect x="3" y="13" width="18" height="6" rx="2"/><circle cx="7" cy="8" r="1"/><circle cx="7" cy="16" r="1"/></svg></div><h3>Docker &amp; Kubernetes</h3><p>Containerization fundamentals &amp; orchestration concepts for portable, resilient deployments.</p></div>
-      <div class="sysd reveal" data-tilt data-cursor><div class="sysd-ic"><svg viewBox="0 0 24 24"><path d="M4 7c0-1.5 3.5-3 8-3s8 1.5 8 3-3.5 3-8 3-8-1.5-8-3zM4 7v10c0 1.5 3.5 3 8 3s8-1.5 8-3V7"/></svg></div><h3>Redis &amp; Caching</h3><p>Caching strategies for low-latency, high-throughput reads and reduced database load.</p></div>
-      <div class="sysd reveal" data-tilt data-cursor><div class="sysd-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg></div><h3>Scalability &amp; Load Balancing</h3><p>System-design fundamentals — horizontal scaling, load balancing &amp; performance under load.</p></div>
-      <div class="sysd reveal" data-tilt data-cursor><div class="sysd-ic"><svg viewBox="0 0 24 24"><path d="M6 18a4 4 0 0 1 0-8 5 5 0 0 1 9.6-1.5A4 4 0 0 1 18 18z"/></svg></div><h3>Mendix Deployment Models</h3><p>Mendix Cloud, Private Cloud / Kubernetes &amp; Azure/AWS deployment topologies.</p></div>
+      <div class="sysd reveal" data-tilt><div class="sysd-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div><h3>Microservices &amp; API Gateways</h3><p>Service decomposition, gateway routing &amp; aggregation patterns for clean, scalable integration boundaries.</p></div>
+      <div class="sysd reveal" data-tilt><div class="sysd-ic"><svg viewBox="0 0 24 24"><path d="M4 12h6l2-5 3 10 2-5h3"/></svg></div><h3>Event-Driven &amp; Webhooks</h3><p>Webhook-driven event integration and async messaging for responsive, decoupled systems.</p></div>
+      <div class="sysd reveal" data-tilt><div class="sysd-ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="6" rx="2"/><rect x="3" y="13" width="18" height="6" rx="2"/><circle cx="7" cy="8" r="1"/><circle cx="7" cy="16" r="1"/></svg></div><h3>Docker &amp; Kubernetes</h3><p>Containerization fundamentals &amp; orchestration concepts for portable, resilient deployments.</p></div>
+      <div class="sysd reveal" data-tilt><div class="sysd-ic"><svg viewBox="0 0 24 24"><path d="M4 7c0-1.5 3.5-3 8-3s8 1.5 8 3-3.5 3-8 3-8-1.5-8-3zM4 7v10c0 1.5 3.5 3 8 3s8-1.5 8-3V7"/></svg></div><h3>Redis &amp; Caching</h3><p>Caching strategies for low-latency, high-throughput reads and reduced database load.</p></div>
+      <div class="sysd reveal" data-tilt><div class="sysd-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg></div><h3>Scalability &amp; Load Balancing</h3><p>Fundamentals of horizontal scaling, load balancing &amp; performance under load.</p></div>
+      <div class="sysd reveal" data-tilt><div class="sysd-ic"><svg viewBox="0 0 24 24"><path d="M6 18a4 4 0 0 1 0-8 5 5 0 0 1 9.6-1.5A4 4 0 0 1 18 18z"/></svg></div><h3>Mendix Deployment Models</h3><p>Mendix Cloud, Private Cloud / Kubernetes &amp; Azure/AWS deployment topologies.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TEACHING -->
+<section id="teaching">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-tag"><span class="bar"></span><span class="num">06</span> Teaching</div>
+      <h2 class="sec-title">Sharing <span class="ital">what I learn.</span></h2>
+      <p class="sec-sub">Helping other developers learn Mendix is the part of the job I enjoy most.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc reveal" data-tilt><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Mentoring juniors</h3><p>Mentored <b>4 junior developers</b> at Nagarro and now teach junior team members at alfanar.</p></div>
+      <div class="svc reveal" data-tilt><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21a2 2 0 0 0 2 0h13M8 8h7M8 12h5"/></svg></div><h3>Writing guides</h3><p>Guides on building an AI agent with the <b>Mendix GenAI Suite</b>, the GenAI Connector for beginners, and CI/CD in Mendix.</p></div>
+      <div class="svc reveal" data-tilt><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5zM9 11h7M9 14h4"/></svg></div><h3>Posting on LinkedIn</h3><p>I share Mendix and AI learnings with my network. <a href="https://linkedin.com/in/pavankalyansunkara" target="_blank" rel="noopener" style="color:var(--teal)">Follow along</a></p></div>
     </div>
   </div>
 </section>
@@ -504,15 +541,16 @@ footer p{font-family:var(--mono);font-size:12px;color:var(--ink-faint)}
 <section id="certs">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="sec-tag"><span class="bar"></span><span class="num">06</span> Certifications</div>
-      <h2 class="sec-title" data-scramble>Mendix <span class="ital">certified.</span></h2>
-      <p class="sec-sub">Certified across the Mendix ladder — and still climbing.</p>
+      <div class="sec-tag"><span class="bar"></span><span class="num">07</span> Certifications</div>
+      <h2 class="sec-title">Mendix <span class="ital">certified.</span></h2>
+      <p class="sec-sub">Three developer levels completed, with Expert in progress.</p>
     </div>
     <div class="cert-grid">
-      <div class="cert reveal" data-cursor><div class="mx">mx</div><h5>Mendix Advanced Developer</h5><div class="cmeta">Issued Aug 2025</div><span class="cbadge">Advanced</span></div>
-      <div class="cert reveal" data-cursor><div class="mx">mx</div><h5>Mendix Intermediate Developer</h5><div class="cmeta">Issued Apr 2024</div><span class="cbadge">Intermediate</span></div>
-      <div class="cert reveal" data-cursor><div class="mx">mx</div><h5>Mendix Rapid Developer</h5><div class="cmeta">Issued Nov 2022</div><span class="cbadge">Rapid</span></div>
-      <div class="cert reveal pursuing" data-cursor><div class="mx">mx</div><h5>Mendix Expert Developer</h5><div class="cmeta">In progress</div><span class="cbadge">Pursuing</span></div>
+      <div class="cert reveal"><div class="mx">mx</div><h5>Mendix Advanced Developer</h5><div class="cmeta">Issued Aug 2025</div><span class="cbadge">Advanced</span></div>
+      <div class="cert reveal"><div class="mx">mx</div><h5>Mendix Intermediate Developer</h5><div class="cmeta">Issued Apr 2024</div><span class="cbadge">Intermediate</span></div>
+      <div class="cert reveal"><div class="mx">mx</div><h5>Mendix Rapid Developer</h5><div class="cmeta">Issued Nov 2022</div><span class="cbadge">Rapid</span></div>
+      <div class="cert reveal"><div class="mx">mx</div><h5>Mendix AI</h5><div class="cmeta">Completed</div><span class="cbadge">AI</span></div>
+      <div class="cert reveal pursuing"><div class="mx">mx</div><h5>Mendix Expert Developer</h5><div class="cmeta">In progress</div><span class="cbadge">Pursuing</span></div>
     </div>
   </div>
 </section>
@@ -521,13 +559,13 @@ footer p{font-family:var(--mono);font-size:12px;color:var(--ink-faint)}
 <section id="education">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="sec-tag"><span class="bar"></span><span class="num">07</span> Education</div>
-      <h2 class="sec-title" data-scramble>Where I <span class="ital">started.</span></h2>
+      <div class="sec-tag"><span class="bar"></span><span class="num">08</span> Education</div>
+      <h2 class="sec-title">Where I <span class="ital">started.</span></h2>
     </div>
     <div class="edu-card reveal">
       <div class="edu-ic"><svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5zM6 12v5c0 1 3 3 6 3s6-2 6-3v-5"/></svg></div>
       <div class="edu-school">Gudlavalleru Engineering College</div>
-      <div class="edu-deg">B.Tech — Electronics &amp; Communication Engineering</div>
+      <div class="edu-deg">B.Tech, Electronics &amp; Communication Engineering</div>
       <div class="edu-meta">2018 — 2022 · India</div>
     </div>
   </div>
@@ -536,23 +574,24 @@ footer p{font-family:var(--mono);font-size:12px;color:var(--ink-faint)}
 <!-- CONTACT -->
 <section id="contact" class="contact">
   <div class="wrap">
-    <div class="sec-tag"><span class="bar"></span> Let's build</div>
-    <h2>Got an app <span class="ital">to build?</span></h2>
-    <p>Startup MVP, enterprise system, or a rescue project — I deliver production-quality Mendix apps without the enterprise price tag. Freelance · Contract · Full-time (Remote · PAN India · International w/ visa sponsorship).</p>
+    <div class="sec-tag"><span class="bar"></span> Contact</div>
+    <h2>Let's <span class="ital">connect.</span></h2>
+    <p>Want to talk about Mendix, AI in low-code or learning the platform? Send me a message.</p>
     <div class="contact-row">
-      <a class="btn btn-primary" href="mailto:sunkara.pavankalyan02@gmail.com" data-cursor>Email me →</a>
-      <a class="btn btn-violet" href="Pavan_Kalyan_Sunkara_Resume.pdf" download data-cursor>Download résumé ↓</a>
-      <a class="btn btn-ghost" href="tel:+919010869169" data-cursor>Call · +91 90108 69169</a>
+      <a class="btn btn-primary" href="mailto:sunkara.pavankalyan02@gmail.com">Email me →</a>
+      <a class="btn btn-violet" href="Pavan_Kalyan_Sunkara_Resume.pdf" download>Download résumé ↓</a>
+      <a class="btn btn-ghost" href="https://linkedin.com/in/pavankalyansunkara" target="_blank" rel="noopener">LinkedIn</a>
     </div>
     <div class="contact-links">
-      <a href="mailto:sunkara.pavankalyan02@gmail.com" data-cursor><svg class="cl-ic" viewBox="0 0 24 24"><path d="M2 5a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5zm2 1.4V18h16V6.4l-8 5.5-8-5.5zM4.8 6 12 11l7.2-5H4.8z"/></svg><span class="k">email/</span>sunkara.pavankalyan02@gmail.com</a>
-      <a href="https://linkedin.com/in/pavankalyansunkara" target="_blank" rel="noopener" data-cursor><svg class="cl-ic" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span class="k">linkedin/</span>pavankalyansunkara</a>
-      <a href="tel:+919010869169" data-cursor><svg class="cl-ic" viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1z"/></svg><span class="k">phone/</span>+91 90108 69169</a>
+      <a href="mailto:sunkara.pavankalyan02@gmail.com"><svg class="cl-ic" viewBox="0 0 24 24"><path d="M2 5a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5zm2 1.4V18h16V6.4l-8 5.5-8-5.5zM4.8 6 12 11l7.2-5H4.8z"/></svg><span class="k">email/</span>sunkara.pavankalyan02@gmail.com</a>
+      <a href="https://linkedin.com/in/pavankalyansunkara" target="_blank" rel="noopener"><svg class="cl-ic" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span class="k">linkedin/</span>pavankalyansunkara</a>
+      <a href="tel:+966500251846"><svg class="cl-ic" viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1z"/></svg><span class="k">ksa/</span>+966 50 025 1846</a>
+      <a href="tel:+919010869169"><svg class="cl-ic" viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1z"/></svg><span class="k">india/</span>+91 90108 69169</a>
     </div>
   </div>
 </section>
 
-<footer><div class="wrap"><p>Pavan Kalyan Sunkara — Senior Mendix Developer</p></div></footer>
+<footer><div class="wrap"><p>© 2026 Pavan Kalyan Sunkara, Mendix Consultant</p></div></footer>
 
 <script type="module">
 const ICONS={
@@ -567,16 +606,6 @@ const ICONS={
   "json":{l:"JSON",c:"#cccccc",d:"M12.043 23.968c.479-.004.953-.029 1.426-.094a11.805 11.805 0 003.146-.863 12.404 12.404 0 003.793-2.542 11.977 11.977 0 002.44-3.427 11.794 11.794 0 001.02-3.476c.149-1.16.135-2.346-.045-3.499a11.96 11.96 0 00-.793-2.788 11.197 11.197 0 00-.854-1.617c-1.168-1.837-2.861-3.314-4.81-4.3a12.835 12.835 0 00-2.172-.87h-.005c.119.063.24.132.345.201.12.074.239.146.351.225a8.93 8.93 0 011.559 1.33c1.063 1.145 1.797 2.548 2.218 4.041.284.982.434 1.998.495 3.017.044.743.044 1.491-.047 2.229-.149 1.27-.554 2.51-1.228 3.596a7.475 7.475 0 01-1.903 2.084c-1.244.928-2.877 1.482-4.436 1.114a3.916 3.916 0 01-.748-.258 4.692 4.692 0 01-.779-.45 6.08 6.08 0 01-1.244-1.105 6.507 6.507 0 01-1.049-1.747 7.366 7.366 0 01-.494-2.54c-.03-1.273.225-2.553.854-3.67a6.43 6.43 0 011.663-1.918c.225-.178.464-.333.704-.479l.016-.007a5.121 5.121 0 00-1.441-.12 4.963 4.963 0 00-1.228.24c-.359.12-.704.27-1.019.45a6.146 6.146 0 00-.733.494c-.211.18-.42.36-.615.555-1.123 1.153-1.768 2.682-2.022 4.256-.15.973-.15 1.96-.091 2.95.105 1.395.391 2.787.945 4.062a8.518 8.518 0 001.348 2.173 8.14 8.14 0 003.132 2.23 7.934 7.934 0 002.113.54c.074.015.149.015.209.015zm-2.934-.398a4.102 4.102 0 01-.45-.228 8.5 8.5 0 01-2.038-1.534c-1.094-1.137-1.827-2.566-2.247-4.08a15.184 15.184 0 01-.495-3.172 12.14 12.14 0 01.046-2.082c.135-1.257.495-2.501 1.124-3.58a6.889 6.889 0 011.783-2.053 6.23 6.23 0 011.633-.9 5.363 5.363 0 013.522-.045c.029 0 .029 0 .045.03.015.015.045.015.06.03.045.016.104.045.165.074.239.12.479.271.704.42a6.294 6.294 0 012.097 2.502c.42.914.615 1.934.631 2.938.014 1.079-.18 2.157-.645 3.146a6.42 6.42 0 01-2.638 2.832c.09.03.18.045.271.075.225.044.449.074.688.074 1.468.045 2.892-.66 3.94-1.647.195-.18.375-.375.54-.585.225-.27.435-.54.614-.823.239-.375.435-.75.614-1.154a8.112 8.112 0 00.509-1.664c.196-1.004.211-2.022.149-3.026-.135-2.022-.673-4.045-1.842-5.724a9.054 9.054 0 00-.555-.719 9.868 9.868 0 00-1.063-1.034 8.477 8.477 0 00-1.363-.915 9.927 9.927 0 00-1.692-.598l-.3-.06c-.209-.03-.42-.044-.634-.06a8.453 8.453 0 00-1.015.016c-.704.045-1.412.16-2.112.337C5.799 1.227 2.863 3.566 1.3 6.67A11.834 11.834 0 00.238 9.801a11.81 11.81 0 00-.104 3.775c.12 1.02.374 2.023.778 2.977.227.57.511 1.124.825 1.648 1.094 1.783 2.683 3.236 4.51 4.24.688.39 1.408.69 2.157.944.226.074.45.15.689.21z"},
   "swagger":{l:"OpenAPI",c:"#85EA2D",d:"M12 0C5.383 0 0 5.383 0 12s5.383 12 12 12c6.616 0 12-5.383 12-12S18.616 0 12 0zm0 1.144c5.995 0 10.856 4.86 10.856 10.856 0 5.995-4.86 10.856-10.856 10.856-5.996 0-10.856-4.86-10.856-10.856C1.144 6.004 6.004 1.144 12 1.144zM8.37 5.868a6.707 6.707 0 0 0-.423.005c-.983.056-1.573.517-1.735 1.472-.115.665-.096 1.348-.143 2.017-.013.35-.05.697-.115 1.038-.134.609-.397.798-1.016.83a2.65 2.65 0 0 0-.244.042v1.463c1.126.055 1.278.452 1.37 1.629.033.429-.013.858.015 1.287.018.406.073.808.156 1.2.259 1.075 1.307 1.435 2.575 1.218v-1.283c-.203 0-.383.005-.558 0-.43-.013-.591-.12-.632-.535-.056-.535-.042-1.08-.075-1.62-.064-1.001-.175-1.988-1.153-2.625.503-.37.868-.812.983-1.398.083-.41.134-.821.166-1.237.028-.415-.023-.84.014-1.25.06-.665.102-.937.9-.91.12 0 .235-.017.369-.027v-1.31c-.16 0-.31-.004-.454-.006zm7.593.009a4.247 4.247 0 0 0-.813.06v1.274c.245 0 .434 0 .623.005.328.004.577.13.61.494.032.332.031.669.064 1.006.065.669.101 1.347.217 2.007.102.544.475.95.941 1.283-.817.549-1.057 1.333-1.098 2.215-.023.604-.037 1.213-.069 1.822-.028.554-.222.734-.78.748-.157.004-.31.018-.484.028v1.305c.327 0 .627.019.927 0 .932-.055 1.495-.507 1.68-1.412.078-.498.124-1 .138-1.504.032-.461.028-.927.074-1.384.069-.715.397-1.01 1.112-1.057a.972.972 0 0 0 .199-.046v-1.463c-.12-.014-.204-.027-.291-.032-.536-.023-.804-.203-.937-.71a5.146 5.146 0 0 1-.152-.993c-.037-.618-.033-1.241-.074-1.86-.08-1.192-.794-1.753-1.887-1.786zm-6.89 5.28a.844.844 0 0 0-.083 1.684h.055a.83.83 0 0 0 .877-.78v-.046a.845.845 0 0 0-.83-.858zm2.911 0a.808.808 0 0 0-.834.78c0 .027 0 .05.004.078 0 .503.342.826.859.826.507 0 .826-.332.826-.853-.005-.503-.342-.836-.855-.831zm2.963 0a.861.861 0 0 0-.876.835c0 .47.378.849.849.849h.009c.425.074.853-.337.881-.83.023-.457-.392-.854-.863-.854z"},
 };
-
-/* ============ CUSTOM CURSOR ============ */
-const cursor=document.getElementById('cursor'),cursorDot=document.getElementById('cursorDot');
-let cx=innerWidth/2,cy=innerHeight/2,tx=cx,ty=cy;
-if(matchMedia('(hover:hover)').matches && innerWidth>860){
-  addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY;cursorDot.style.transform=`translate(${tx}px,${ty}px) translate(-50%,-50%)`;});
-  (function follow(){cx+=(tx-cx)*0.18;cy+=(ty-cy)*0.18;cursor.style.transform=`translate(${cx}px,${cy}px) translate(-50%,-50%)`;requestAnimationFrame(follow);})();
-  const bind=()=>document.querySelectorAll('[data-cursor]').forEach(el=>{el.addEventListener('pointerenter',()=>cursor.classList.add('big'));el.addEventListener('pointerleave',()=>cursor.classList.remove('big'));});
-  bind(); window.__bindCursor=bind;
-}
 
 /* ============ HERO MICROFLOW (SVG, animated) ============ */
 /* A Mendix-style flow: green start ● → action ▭ → decision ◆ → two branches → end ●
@@ -609,8 +638,7 @@ async function loadThree(){
   for(const u of cdns){try{return await import(u);}catch(e){}}
   return null;
 }
-const THREE=await loadThree();
-if(THREE) build3D(THREE);
+if(innerWidth>960)loadThree().then(T=>{if(T)build3D(T);}).catch(()=>{});
 function build3D(THREE){
   const canvas=document.getElementById('bg3d');if(!canvas)return;
   const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
@@ -687,34 +715,8 @@ function build3D(THREE){
   })();
 }
 
-/* ============ SCRAMBLE TEXT on section titles ============ */
-const CH='!<>-_\\/[]{}=+*^?#________';
-function scramble(el){
-  const target=el.dataset.text||el.textContent; // plain fallback
-  // Only scramble the plain-text nodes, keep inner HTML span. Simpler: scramble whole textContent then restore HTML.
-}
-// Lightweight: animate section titles by revealing with a brief scramble on their first text node
-function scrambleTitle(el){
-  const html=el.innerHTML;
-  const plain=el.textContent;
-  let frame=0;const dur=28;
-  const queue=plain.split('').map((c,i)=>({c,start:Math.floor(Math.random()*15),end:Math.floor(Math.random()*15)+15}));
-  const iv=setInterval(()=>{
-    let out='';
-    queue.forEach(q=>{
-      if(frame>=q.end)out+=q.c;
-      else if(frame>=q.start)out+=CH[Math.floor(Math.random()*CH.length)];
-      else out+='';
-    });
-    el.textContent=out;
-    if(frame++>dur){clearInterval(iv);el.innerHTML=html;}
-  },28);
-}
-const scrambleIO=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){scrambleTitle(e.target);scrambleIO.unobserve(e.target);}}),{threshold:.6});
-document.querySelectorAll('[data-scramble]').forEach(el=>scrambleIO.observe(el));
-
 /* ============ TILT on service cards ============ */
-document.querySelectorAll('[data-tilt]').forEach(card=>{
+if(matchMedia('(hover:hover)').matches)document.querySelectorAll('[data-tilt]').forEach(card=>{
   card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect();const px=(e.clientX-r.left)/r.width-0.5,py=(e.clientY-r.top)/r.height-0.5;card.style.transform=`perspective(800px) rotateY(${px*8}deg) rotateX(${-py*8}deg) translateY(-6px)`;});
   card.addEventListener('pointerleave',()=>{card.style.transform='';});
 });
@@ -724,30 +726,40 @@ function showHero(){
   document.querySelectorAll('.anim').forEach((el,i)=>{el.style.transition='opacity .7s ease, transform .7s ease';el.style.transform='translateY(20px)';setTimeout(()=>{el.style.opacity=1;el.style.transform='none';},220+i*130);});
   document.querySelectorAll('.anim-name').forEach((el,i)=>{el.style.transition='transform .9s cubic-bezier(.16,1,.3,1)';setTimeout(()=>el.style.transform='translateY(0)',160+i*130);});
 }
-(function preload(){
-  const fill=document.getElementById('lbarFill'),lpct=document.getElementById('lpct'),loader=document.getElementById('loader');
-  let prog=0;const iv=setInterval(()=>{prog=Math.min(100,prog+Math.random()*18);fill.style.width=prog+'%';lpct.textContent='ASSEMBLING '+Math.floor(prog)+'%';if(prog>=100){clearInterval(iv);setTimeout(()=>{loader.classList.add('done');showHero();},350);}},100);
-})();
+showHero();
 
 /* ============ PROJECT PIPELINE — app assembling per scene ============ */
 const SCENES=[
-  {tag:"PROJECT 01 / 04",ttl:"An AI bot that answers for itself",color:"#a78bfa"},
-  {tag:"PROJECT 02 / 04",ttl:"Onboarding, automated end to end",color:"#2dd4bf"},
-  {tag:"PROJECT 03 / 04",ttl:"50,000 records, zero lost",color:"#38bdf8"},
-  {tag:"PROJECT 04 / 04",ttl:"A warehouse that runs itself",color:"#fbbf24"},
+  {tag:"PROJECT 01 / 06",ttl:"HR requests in one place",color:"#f472b6"},
+  {tag:"PROJECT 02 / 06",ttl:"From development to production",color:"#2dd4bf"},
+  {tag:"PROJECT 03 / 06",ttl:"An AI bot that answers for itself",color:"#a78bfa"},
+  {tag:"PROJECT 04 / 06",ttl:"Onboarding, automated end to end",color:"#2dd4bf"},
+  {tag:"PROJECT 05 / 06",ttl:"50,000 records, zero lost",color:"#38bdf8"},
+  {tag:"PROJECT 06 / 06",ttl:"A warehouse that runs itself",color:"#fbbf24"},
 ];
 /* A phone/screen frame that "assembles" blocks; content varies per project */
 function sceneSVG(i,c){
   const W=430,H=500;
   const phone=(inner)=>`<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto">
-    <defs><radialGradient id="pg" cx="50%" cy="30%" r="70%"><stop offset="0%" stop-color="${c}" stop-opacity="0.16"/><stop offset="100%" stop-color="${c}" stop-opacity="0"/></radialGradient></defs>
-    <rect width="${W}" height="${H}" fill="url(#pg)"/>
+    <defs><radialGradient id="pg${i}" cx="50%" cy="30%" r="70%"><stop offset="0%" stop-color="${c}" stop-opacity="0.16"/><stop offset="100%" stop-color="${c}" stop-opacity="0"/></radialGradient></defs>
+    <rect width="${W}" height="${H}" fill="url(#pg${i})"/>
     <rect x="115" y="40" width="200" height="420" rx="26" fill="#0a0f1a" stroke="rgba(130,180,220,0.22)" stroke-width="2"/>
     <rect x="127" y="52" width="176" height="396" rx="16" fill="#070c15"/>
     <rect x="188" y="60" width="54" height="7" rx="3.5" fill="#1b2740"/>
     <rect x="115" y="38" width="200" height="4" rx="2" fill="${c}" opacity="0.9"/>
     <g transform="translate(137,80)">${inner}</g></svg>`;
-  if(i===0){ // AI bot chat assembling
+  if(i===0){ // HR hub: request moves through its steps
+    let rows='';['Request','Approval','Report'].forEach((t,k)=>{const y=k*78;rows+=`<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".4s" begin="${k*0.35}s" fill="freeze"/><rect x="0" y="${y}" width="156" height="50" rx="10" fill="rgba(244,114,182,.08)" stroke="${c}" stroke-opacity=".6" stroke-width="1.2"/><circle cx="24" cy="${y+25}" r="10" fill="none" stroke="${c}" stroke-width="1.5"/><text x="24" y="${y+28.5}" text-anchor="middle" font-family="monospace" font-size="10" fill="${c}">${k+1}</text><text x="46" y="${y+29}" font-family="monospace" font-size="11" fill="#eaf1f7">${t}</text>${k<2?`<path d="M78 ${y+50} V${y+78}" stroke="${c}" stroke-opacity=".5" stroke-width="1.4"/>`:''}</g>`;});
+    return phone(`<text x="0" y="6" font-family="monospace" font-size="9" fill="${c}">HR Digital Hub</text><g transform="translate(0,24)">${rows}</g>
+      <circle r="4" cx="78" fill="${c}"><animate attributeName="cy" values="74;102;102;152;180" dur="3s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0;1;0" dur="3s" begin="1.2s" repeatCount="indefinite"/></circle>
+      <rect x="0" y="292" width="156" height="34" rx="9" fill="none" stroke="${c}" stroke-width="1" stroke-dasharray="4 4"/><text x="78" y="313" text-anchor="middle" font-family="monospace" font-size="10" fill="${c}">in progress</text>`);
+  }
+  if(i===1){ // Food Safety: three environments
+    let env='';['Development','QA','Production'].forEach((t,k)=>{const y=k*78;env+=`<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".4s" begin="${k*0.35}s" fill="freeze"/><rect x="0" y="${y}" width="156" height="58" rx="10" fill="rgba(45,212,191,.06)" stroke="${k===0?c:'rgba(130,180,220,.3)'}" stroke-width="1.3"/><rect x="14" y="${y+14}" width="22" height="8" rx="2" fill="${c}" opacity="${1-k*0.3}"/><rect x="14" y="${y+25}" width="22" height="8" rx="2" fill="${c}" opacity="${0.8-k*0.25}"/><rect x="14" y="${y+36}" width="22" height="8" rx="2" fill="${c}" opacity="${0.6-k*0.2}"/><text x="48" y="${y+33}" font-family="monospace" font-size="11" fill="#eaf1f7">${t}</text></g>`;});
+    return phone(`<text x="0" y="6" font-family="monospace" font-size="9" fill="${c}">Food Safety · Mendix</text><g transform="translate(0,24)">${env}</g>
+      <rect x="0" y="292" width="156" height="34" rx="9" fill="none" stroke="${c}" stroke-width="1" stroke-dasharray="4 4"/><text x="78" y="313" text-anchor="middle" font-family="monospace" font-size="10" fill="${c}">in progress</text>`);
+  }
+  if(i===2){ // AI bot chat assembling
     return phone(`<text x="0" y="6" font-family="monospace" font-size="9" fill="${c}">AI Bot · RAG</text>
       <rect x="0" y="20" width="120" height="26" rx="9" fill="rgba(167,139,250,.14)" stroke="${c}" stroke-width="1"><animate attributeName="opacity" from="0" to="1" dur=".4s" begin="0s" fill="freeze"/></rect>
       <rect x="36" y="60" width="120" height="26" rx="9" fill="rgba(56,189,248,.10)" stroke="#38bdf8" stroke-width="1"><animate attributeName="opacity" from="0" to="1" dur=".4s" begin=".4s" fill="freeze"/></rect>
@@ -757,18 +769,18 @@ function sceneSVG(i,c){
       <circle cx="78" cy="230" r="18" fill="none" stroke="${c}" stroke-width="1" opacity="0.4"><animate attributeName="r" values="9;28" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.5;0" dur="1.8s" repeatCount="indefinite"/></circle>
       <rect x="0" y="300" width="156" height="30" rx="8" fill="rgba(13,18,32,.9)" stroke="${c}" stroke-width="1"/><text x="12" y="320" font-family="monospace" font-size="9" fill="${c}">ask anything…</text>`);
   }
-  if(i===1){ // workflow steps stacking
+  if(i===3){ // workflow steps stacking
     let steps='';['Request','Approve · L1','Approve · L2','Onboarded ✓'].forEach((t,k)=>{const col=k===3?c:'#8b9bb2';steps+=`<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".4s" begin="${k*0.35}s" fill="freeze"/><rect x="0" y="${k*54}" width="156" height="42" rx="9" fill="rgba(45,212,191,.06)" stroke="${k===3?c:'rgba(130,180,220,0.2)'}" stroke-width="1.2"/><circle cx="22" cy="${k*54+21}" r="9" fill="none" stroke="${col}" stroke-width="1.6"/><path d="M18 ${k*54+21} l4 4 l7 -9" stroke="${col}" stroke-width="2" fill="none"/><text x="42" y="${k*54+25}" font-family="monospace" font-size="10" fill="#eaf1f7">${t}</text></g>`;});
     return phone(`<text x="0" y="6" font-family="monospace" font-size="9" fill="${c}">onboarding.flow()</text><g transform="translate(0,20)">${steps}</g><text x="0" y="266" font-family="monospace" font-size="10" fill="${c}">-50% time ↓</text>`);
   }
-  if(i===2){ // migration records flow into DB
+  if(i===4){ // migration records flow into DB
     let dots='';for(let k=0;k<26;k++){const y=30+Math.random()*150;const delay=(Math.random()*2).toFixed(2);dots+=`<circle cx="6" cy="${y}" r="2.4" fill="${c}"><animate attributeName="cx" values="6;150" dur="2s" begin="${delay}s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="2s" begin="${delay}s" repeatCount="indefinite"/></circle>`;}
     return phone(`<text x="0" y="6" font-family="monospace" font-size="9" fill="${c}">migrate · 50K+ rows</text>
       <rect x="150" y="20" width="6" height="180" rx="3" fill="${c}"/>
       ${dots}
       <g transform="translate(0,230)"><rect x="0" y="0" width="156" height="70" rx="10" fill="rgba(56,189,248,.06)" stroke="${c}" stroke-width="1.2"/><text x="14" y="30" font-family="monospace" font-size="11" fill="#eaf1f7">50,000+</text><text x="14" y="50" font-family="monospace" font-size="9" fill="${c}">records · 0 lost</text></g>`);
   }
-  // i===3 warehouse throughput
+  // i===5 warehouse throughput
   let bars='';[40,60,48,72,58,80].forEach((h,k)=>{bars+=`<rect x="${8+k*26}" y="${170-h}" width="18" height="${h}" rx="3" fill="${c}" opacity="0.9"><animate attributeName="height" from="0" to="${h}" dur=".6s" begin="${k*0.08}s" fill="freeze"/><animate attributeName="y" from="170" to="${170-h}" dur=".6s" begin="${k*0.08}s" fill="freeze"/></rect>`;}
   );
   let boxes='';for(let r=0;r<2;r++)for(let col=0;col<4;col++){boxes+=`<rect x="${col*40}" y="${200+r*40}" width="34" height="34" rx="4" fill="none" stroke="${c}" stroke-width="1.2" opacity="${0.4+Math.random()*0.5}"><animate attributeName="opacity" values="0;${(0.4+Math.random()*0.5).toFixed(2)}" dur=".5s" begin="${(r*4+col)*0.08}s" fill="freeze"/></rect>`;}
@@ -807,7 +819,7 @@ if(isMobile){
 }else{
   applyScene(0);
 }
-const pio=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.4});
+const pio=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
 document.querySelectorAll('.pipe-card').forEach(el=>pio.observe(el));
 
 /* ============ SKILLS ============ */
@@ -823,25 +835,24 @@ const EXTRA={
 function glyph(o){return `<svg viewBox="0 0 24 24"${o.stroke?' class="stroke"':''}><path d="${o.d}"/></svg>`;}
 function svgForIcon(slug){const ic=ICONS[slug];if(!ic)return'';return `<svg viewBox="0 0 24 24"><path d="${ic.d}"/></svg>`;}
 const SKILLS=[
-  {h:"Mendix Platform",custom:[MENDIX],domain:["Microflows / Nanoflows","Domain Modeling","Widgets","Task Queues","Scheduled Events","Mendix System Design"]},
-  {h:"Mendix AI",domain:["AI Bot Builder","RAG Injection","AI-Assisted Dev","Smart Suggestions","Mendix AI Certified"]},
-  {h:"Integrations",extra:["rest"],icons:["postman","swagger","json"],domain:["SOAP / Web Services","Graph API","Webhooks","API Gateway","Teamcenter / PLM"]},
+  {h:"Mendix Platform",custom:[MENDIX],domain:["Microflows / Nanoflows","Domain Modeling","Widgets","Task Queues","Scheduled Events","Mendix SDK"]},
+  {h:"Mendix AI",domain:["AI Bot Builder","RAG Injection","AI-Assisted Dev","GenAI Suite","Claude Code","Mendix AI Certified"]},
+  {h:"Integrations",extra:["rest"],icons:["postman","swagger","json"],domain:["SOAP / Web Services","Graph API","Teamcenter / PLM"]},
   {h:"Security",domain:["SSO · SAML 2.0","OAuth 2.0","ACP / RBAC","Data Access Rules","Input Validation"]},
-  {h:"Frontend & Backend",icons:["html5","css3","sass","javascript","openjdk"],extra:["sqlserver"],domain:["OQL / XPath","Performance Tuning","Caching","ETL"]},
-  {h:"DevOps & Cloud",extra:["azure","cicd","cloud"],icons:["git","jira"],domain:["Azure Boards","Agile / Scrum"]},
+  {h:"Frontend & Backend",icons:["html5","css3","sass","javascript","openjdk"],extra:["sqlserver"],domain:["OQL / XPath","Performance Tuning","Caching","ETL","C# / .NET (learning)"]},
+  {h:"DevOps & Cloud",extra:["azure","cicd","cloud"],icons:["git","jira"],domain:["Azure Boards","Azure DevOps (learning)","Agile / Scrum"]},
 ];
 const grid=document.getElementById('skillsGrid');
 SKILLS.forEach(cat=>{let chips='';
-  (cat.custom||[]).forEach(o=>{chips+=`<div class="logo-chip" data-c="${o.c}" data-cursor>${glyph(o)}<span>${o.l}</span></div>`;});
-  (cat.icons||[]).forEach(slug=>{const ic=ICONS[slug];if(!ic)return;chips+=`<div class="logo-chip" data-c="${ic.c}" data-cursor>${svgForIcon(slug)}<span>${ic.l}</span></div>`;});
-  (cat.extra||[]).forEach(key=>{const o=EXTRA[key];if(!o)return;chips+=`<div class="logo-chip" data-c="${o.c}" data-cursor>${glyph(o)}<span>${o.l}</span></div>`;});
-  (cat.domain||[]).forEach(label=>{chips+=`<div class="logo-chip dom" data-c="#2dd4bf" data-cursor>${glyph(EXTRA.dot)}<span>${label}</span></div>`;});
+  (cat.custom||[]).forEach(o=>{chips+=`<div class="logo-chip" data-c="${o.c}">${glyph(o)}<span>${o.l}</span></div>`;});
+  (cat.icons||[]).forEach(slug=>{const ic=ICONS[slug];if(!ic)return;chips+=`<div class="logo-chip" data-c="${ic.c}">${svgForIcon(slug)}<span>${ic.l}</span></div>`;});
+  (cat.extra||[]).forEach(key=>{const o=EXTRA[key];if(!o)return;chips+=`<div class="logo-chip" data-c="${o.c}">${glyph(o)}<span>${o.l}</span></div>`;});
+  (cat.domain||[]).forEach(label=>{chips+=`<div class="logo-chip dom" data-c="#2dd4bf">${glyph(EXTRA.dot)}<span>${label}</span></div>`;});
   grid.insertAdjacentHTML('beforeend',`<div class="skill-card reveal"><h4>◆ ${cat.h}</h4><div class="logo-grid">${chips}</div></div>`);
 });
 document.querySelectorAll('.logo-chip[data-c]').forEach(chip=>{const c=chip.dataset.c,svg=chip.querySelector('svg');const st=svg&&svg.classList.contains('stroke');
   chip.addEventListener('pointerenter',()=>{if(svg){if(st)svg.style.stroke=c;else svg.style.fill=c;}chip.style.borderColor=c;});
   chip.addEventListener('pointerleave',()=>{if(svg){svg.style.stroke='';svg.style.fill='';}chip.style.borderColor='';});});
-if(window.__bindCursor)window.__bindCursor();
 
 /* ============ scroll / reveals / counters / nav ============ */
 const nav=document.getElementById('nav'),progress=document.getElementById('progress');
@@ -864,7 +875,7 @@ mio.observe(document.getElementById('metrics'));
 const mb=document.getElementById('menuBtn'),nl=document.getElementById('navLinks');
 const brandTop=document.getElementById('brandTop');
 if(brandTop)brandTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
-mb.addEventListener('click',()=>nl.classList.toggle('open'));
+mb.addEventListener('click',()=>mb.setAttribute('aria-expanded',nl.classList.toggle('open')));
 nl.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nl.classList.remove('open')));
 </script>
 </body>
